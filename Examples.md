@@ -8,4 +8,4 @@ See how can be used this 12-line code to design automatically a computer vision 
 
 ##  Automated detection using a tracking algorithm in multiple X-ray views
 
-In this example, we show how to detect pen tips in pencil cases using a tracking algorithm [see Balu Code]. Details of the method are published in this paper and video. If you want to use the graphic user interface shown in this video, execute the command [Btr_gui] and load the file [pencase.mat](https://github.com/domingomery/Balu/blob/master/ImagesAndData/pencase.mat).
+In this example, we show how to detect pen tips in pencil cases using a tracking algorithm [see Balu Code](https://github.com/domingomery/Balu/blob/master/Tracking/Btr_demo.m). Details of the method are published in this [paper](http://web.ing.puc.cl/~dmery/Prints/Conferences/International/2011-OTCBVS-MultiXray.pdf) and [video](http://www.youtube.com/watch?v=k1qJldAfiQU). If you want to use the graphic user interface shown in this video, execute the command `Btr_gui` and load the file [pencase.mat](https://github.com/domingomery/Balu/blob/master/ImagesAndData/pencase.mat).
