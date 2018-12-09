@@ -1,4 +1,4 @@
-# Applications
+# 1. Applications
 
 ## Fully automated design of a computer vision system
 
@@ -10,7 +10,7 @@ See how can be used this 10-line code to design automatically a computer vision 
 
 In this example, we show how to detect pen tips in pencil cases using a tracking algorithm [see Balu Code](https://github.com/domingomery/Balu/blob/master/Tracking/Btr_demo.m). Details of the method are published in this [paper](http://web.ing.puc.cl/~dmery/Prints/Conferences/International/2011-OTCBVS-MultiXray.pdf) and [video](http://www.youtube.com/watch?v=k1qJldAfiQU). If you want to use the graphic user interface shown in this video, execute the command `Btr_gui` and load the file [pencase.mat](https://github.com/domingomery/Balu/blob/master/ImagesAndData/pencase.mat).
 
-# IMAGE PROCESSING
+# 2. Image Processing
 ## Segmentation of an object in homogeneous background
 With only this command `Bio_segshow('testimg1.jpg')` you can obtain this figure. In addition, you can test any segmentation algorithm using simple commands like the followings bellow. Details of the method are published in this paper.
 
@@ -59,3 +59,24 @@ If you want to calibrate your computer vision system in order to process L*a*b c
 `Y = Bim_rgb2lab(X,M);`
 
 if you don't want to calibrate the computer vision system you can use the theoretical conversion implemented in the function `Bim_rgb2lab0`.
+
+# 3. Feature Extraction
+
+## How to separate T & Y
+In this example we show how to separate the characters 'T' and 'Y' using the eccentricity of the segmented regions. We use the [train image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to establish the threshold automatically and the [test image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to evaluate it [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_clasiTY.m).  
+
+## Hu moments
+
+In this example, we show how to use Hu moments to obtain a good separability in recognition of characters '1', '2' and '3' in this [image](https://github.com/domingomery/Balu/blob/master/Examples/123.bmp) [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_humoments.m).
+
+## How to build feature extraction functions in Balu
+
+In this example, we show how to build a function that computes the centroid of a binary region [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bfx_centroid.m).
+
+## Arrows recognition
+
+In this example, we show how to separate three types of arrows using simple Balu commands. The classification is performed thresholding only one feature. See [Training image](https://github.com/domingomery/Balu/blob/master/Examples/arrows_1.bmp), [Test Image](https://github.com/domingomery/Balu/blob/master/Examples/arrows_2.bmp), and [Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_arrows.m).
+
+## Ellipses
+
+In this example, we show how to fit a binary region to an ellipse. In example 1, we the best ellipses fitted to binary regions of this [image]((https://github.com/domingomery/Balu/blob/master/Examples/forms.bmp)). In example 2, we detect elliptical objects orientated to a determined angle [see Balu Code]((https://github.com/domingomery/Balu/blob/master/Examples/Bex_ellipses.m)).
