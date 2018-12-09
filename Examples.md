@@ -103,7 +103,7 @@ In this example, we show how to test several feature selection algorithms and th
 
 ## Decision lines for classifiers of two features
 
-In this example, we show how can you plot decision lines of different classifiers  [see Balu Code]().
+In this example, we show how can you plot decision lines of different classifiers  [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_decisionline.m).
 ![DecisionLines.jpg](https://github.com/domingomery/Balu/blob/master/Examples/Figures/DecisionLines.jpg)
 
 
