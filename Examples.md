@@ -4,7 +4,7 @@
 
 In this example, we show how to read images from a directory, label the images in classes, extract features, select features, select a classifier and evaluate the performance in only 12 lines! [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_full.m). See methodology in this [paper](http://dmery.sitios.ing.uc.cl/Prints/ISI-Journals/2013-FABT-ComputerVisionSystem.pdf).
 
-See how can be used this 10-line code to design automatically a computer vision system to detect faces. In the [dataset](https://github.com/domingomery/Balu/tree/master/ImagesAndData/faces), there are 60 faces and 200 no-faces. Using only LBP features, Balu is able to select 15 features and a classifier with a performance of 95% validated with cross-validation (warning: the 95% is achieved in this data set, no warranty for other data sets) [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_facedetection.m)  
+See how can be used this 10-line code to design automatically a computer vision system to detect faces. In the [dataset](https://github.com/domingomery/Balu/tree/master/Examples/ExtraData/faces), there are 60 faces and 200 no-faces. Using only LBP features, Balu is able to select 15 features and a classifier with a performance of 95% validated with cross-validation (warning: the 95% is achieved in this data set, no warranty for other data sets) [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_facedetection.m)  
 
 ##  Automated detection using a tracking algorithm in multiple X-ray views
 
@@ -93,8 +93,18 @@ LSEF select feature subsets based on their capacities to reproduce sample projec
 
 ## Feature selection with exhaustive search
 
-In this example, we preselect 10 features using SFS with Fisher criterium, and afterwards we select 4 from them using exhaustive search. In this example, the objective function that will maximized by SFS algorithm is the performance of a KNN classifier with 5 neighbors [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_exsknn.m) 
+In this example, we preselect 10 features using SFS with Fisher criterium, and afterward, we select 4 from them using exhaustive search. In this example, the objective function that will be maximized by SFS algorithm is the performance of a KNN classifier with 5 neighbors [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_exsknn.m) 
 
 ## Comparison of feature selection algorithms
 
-In this example, we show how to test several feature selection algorithms and their combinations [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_fscombination.m).  
+In this example, we show how to test several feature selection algorithms and their combinations [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_fscombination.m). 
+
+# 5. Classification
+
+## Decision lines for classifiers of two features
+
+In this example, we show how can you plot decision lines of different classifiers  [see Balu Code]().
+[!DecisionLines.jpg](https://github.com/domingomery/Balu/blob/master/Examples/Figures/DecisionLines.jpg)
+
+
+ 
