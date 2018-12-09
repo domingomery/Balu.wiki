@@ -85,7 +85,7 @@ In this example, we show how to fit a binary region to an ellipse. In example 1,
 # 4. Feature Selection
 ## Feature selection with Balu algorithm
 
-This example shows how to use Bfs_balu algorithm. This algorithm has three steps: (1) normalizes (using `Bft_norm`), (2) cleans (using `Bfs_clean`), and  (3) selects features (using `Bfs_sfs`). In this example, the objective function that is maximized by SFS algorithm is the performance of a SVM-RBF classifier [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_sfssvm.m).
+This example shows how to use Bfs_balu algorithm. This algorithm has three steps: (1) normalizes (using `Bft_norm`), (2) cleans (using `Bfs_clean`), and  (3) selects features (using `Bfs_sfs`). In this example, the objective function that is maximized by SFS algorithm is the performance of SVM-RBF classifier [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_sfssvm.m).
 
 ## Feature selection with LSEF
 
@@ -104,7 +104,7 @@ In this example, we show how to test several feature selection algorithms and th
 ## Decision lines for classifiers of two features
 
 In this example, we show how can you plot decision lines of different classifiers  [see Balu Code]().
-[!DecisionLines.jpg](https://github.com/domingomery/Balu/blob/master/Examples/Figures/DecisionLines.jpg)
+![DecisionLines.jpg](https://github.com/domingomery/Balu/blob/master/Examples/Figures/DecisionLines.jpg)
 
 
  
