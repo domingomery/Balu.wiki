@@ -2,5 +2,5 @@
 
 Table of contents
 
-1. [Installation](https://github.com/domingomery/Balu/wiki/Installation)
+1. [Installation & Requirements](https://github.com/domingomery/Balu/wiki/Installation)
 
