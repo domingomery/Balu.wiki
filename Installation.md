@@ -5,3 +5,13 @@
 1. Execute setup
 
 That's all! Balu doesn't need any compilation. The installation just add the Balu directories to search path of Matlab.
+
+# Requirements
+Certain functions of Balu call functions from the following toolboxes: 
+- [VLFeat](http://www.vlfeat.org)
+- [Image Processing Toolbox of Mathworks](http://www.mathworks.com)
+- [Neural Network Toolbox of Mathworks](http://www.mathworks.com)
+- [Bioinformatics Toolbox of Mathworks](http://www.mathworks.com)
+- [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
+
+If you want to use these Balu functions you must install the mentioned toolboxes.
