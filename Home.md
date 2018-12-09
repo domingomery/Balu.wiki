@@ -3,4 +3,5 @@
 Table of contents
 
 1. [Installation & Requirements](https://github.com/domingomery/Balu/wiki/Installation)
+1. [Examples](https://github.com/domingomery/Balu/wiki/Examples)
 
