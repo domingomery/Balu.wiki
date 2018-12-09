@@ -2,7 +2,7 @@
 1. Unzip zip file to the desired location of the toolbox in your computer
 1. Start Matlab
 1. Change into the folder used in step 2)
-1. Execute setup
+1. Execute command `setup`
 
 That's all! Balu doesn't need any compilation. The installation just adds the Balu directories to search path of Matlab.
 
