@@ -67,7 +67,7 @@ In this example we show how to separate the characters 'T' and 'Y' using the ecc
 
 ## Hu moments
 
-In this example, we show how to use Hu moments to obtain a good separability in recognition of characters '1', '2' and '3' in this [image](https://github.com/domingomery/Balu/blob/master/Examples/123.bmp) [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_humoments.m).
+In this example, we show how to use Hu moments to obtain a good separability in recognition of characters '1', '2' and '3' in this [image](https://github.com/domingomery/Balu/blob/master/Examples/123.bmp). [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_humoments.m).
 
 ## How to build feature extraction functions in Balu
 
@@ -80,3 +80,21 @@ In this example, we show how to separate three types of arrows using simple Balu
 ## Ellipses
 
 In this example, we show how to fit a binary region to an ellipse. In example 1, we the best ellipses fitted to binary regions of this [image]((https://github.com/domingomery/Balu/blob/master/Examples/forms.bmp)). In example 2, we detect elliptical objects orientated to a determined angle [see Balu Code]((https://github.com/domingomery/Balu/blob/master/Examples/Bex_ellipses.m)).
+
+
+# 4. Feature Selection
+## Feature selection with Balu algorithm
+
+This example shows how to use Bfs_balu algorithm. This algorithm has three steps: (1) normalizes (using `Bft_norm`), (2) cleans (using `Bfs_clean`), and  (3) selects features (using `Bfs_sfs`). In this example, the objective function that is maximized by SFS algorithm is the performance of a SVM-RBF classifier [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_sfssvm.m).
+
+## Feature selection with LSEF
+
+LSEF select feature subsets based on their capacities to reproduce sample projections on principal axes. It can be used to estimate an approximation of PCA using a linear projection of some original features [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_lsef.m).  
+
+## Feature selection with exhaustive search
+
+In this example, we preselect 10 features using SFS with Fisher criterium, and afterwards we select 4 from them using exhaustive search. In this example, the objective function that will maximized by SFS algorithm is the performance of a KNN classifier with 5 neighbors [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_exsknn.m) 
+
+## Comparison of feature selection algorithms
+
+In this example, we show how to test several feature selection algorithms and their combinations [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_fscombination.m).  
