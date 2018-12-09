@@ -1,10 +1,10 @@
-1. Download [zip file](https://github.com/domingomery/Balu/archive/master.zip).
-1. Unzip zip file to the desired location of the toolbox in your computer.
+1. Download [zip file](https://github.com/domingomery/Balu/archive/master.zip)
+1. Unzip zip file to the desired location of the toolbox in your computer
 1. Start Matlab
 1. Change into the folder used in step 2)
 1. Execute setup
 
-That's all! Balu doesn't need any compilation. The installation just add the Balu directories to search path of Matlab.
+That's all! Balu doesn't need any compilation. The installation just adds the Balu directories to search path of Matlab.
 
 # Requirements
 Certain functions of Balu call functions from the following toolboxes: 
