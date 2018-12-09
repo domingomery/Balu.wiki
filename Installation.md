@@ -4,4 +4,4 @@
 1. Change into the folder used in step 2)
 1. Execute setup
 
-_That's all! Balu doesn't need any compilation. The installation just add the Balu directories to search path of Matlab. _
+That's all! Balu doesn't need any compilation. The installation just add the Balu directories to search path of Matlab.
