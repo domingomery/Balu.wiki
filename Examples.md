@@ -113,7 +113,7 @@ In Balu, there are some definitions:
 * `dt` is the ideal classification of `Xt`. It is a vector of Nx1 elements. It is used to evaluate the classification of `Xt`.
 * `op` are the options of the classifier. For example, for KNN with 3 neighbors, we define `op.k=3`.
 
-In Balu, the classifiers are implemented as functions `Bcl_name`, where `name` is the name of the classifier. See the following example that shows `Bcl_lda`. 
+In Balu, the classifiers are implemented as functions `Bcl_`_name_, where _name_ is the name of the classifier. See the following example that shows Linear Discriminant Analysis using `Bcl_lda`. 
 
 
 
