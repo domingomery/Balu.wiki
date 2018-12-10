@@ -107,9 +107,9 @@ In this example, we show how to test several feature selection algorithms and th
 
 # 5. Classification
 In Balu, there are some definitions:
-* `X` is the training data (one sample per row). It is a matrix of Nxm elements, N samples and each sample has m features.
+* `X` is the training data (one sample per row). It is a matrix of Nxm elements, N samples, and each sample has m features.
 * `d` is the ideal classification of `X`. It is a vector of Nx1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
-* `Xt` is the testing data defined as `X`. It is a matrix of Ntxm elements, Nt samples and each sample has m features.
+* `Xt` is the testing data defined as `X`. It is a matrix of Ntxm elements, Nt samples, and each sample has m features.
 * `dt` is the ideal classification of `Xt`. It is a vector of Nx1 elements. It is used to evaluate the classification of `Xt`.
 * `op` are the options of the classifier. For example, for KNN with 3 neighbors, we define `op.k=3`.
 
@@ -122,7 +122,7 @@ In Balu, the classifiers are implemented as functions `Bcl_`_name_, where _name_
 
 
 ## Example with LDA
-With simple code lines you are able to train and test a classifier. 
+With simple code lines, you are able to train and test a classifier. 
 ![ExampleLDA.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleLDA.png)
 
 ### LDA: Training & Test together
@@ -164,6 +164,6 @@ In this example, we show how can you plot decision lines of different classifier
 # 6. Evaluation
 
 ## Cross-validation
-With Balu it is very easy to evalute many classifiers on the same data. Take a look of this code to see how to compute 10-fold cross-validation performance of 9 classifiers (this example is given by typing `help Bev_crossval`)
+With Balu it is very easy to evaluate many classifiers on the same data. Take a look of this code to see how to compute 10-fold cross-validation performance of 9 classifiers (this example is given by typing `help Bev_crossval`)
 ![ExampleCrossVal.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleCrossVal.png)
  
