@@ -113,19 +113,28 @@ With simple code lines you are able to train and test a classifier
 
 ### Training & Test together
 `load datagauss             % simulated data (2 classes, 2 features)`
+
 `Bio_plotfeatures(X,d)      % plot feature space`
+
 `op.p = [0.5 0.5];          % a priori probabilities`
+
 `ds = Bcl_lda(X,d,Xt,op);   % LDA classifier`
+
 `p = Bev_performance(ds,dt) % performance on test data`
 
 ### Only Training
+
 `load datagauss             % simulated data (2 classes, 2 features)`
+
 `Bio_plotfeatures(X,d)      % plot feature space`
+
 `op.p = [0.5 0.5];          % a priori probabilities`
+
 `op = Bcl_lda(X,d,op);      % LDA classifier`
 
 ### Only Testing (after training)
 `ds = Bcl_lda(Xt,op);       % LDA classifier`
+
 `p = Bev_performance(ds,dt) % performance on test data`
 
 
@@ -136,4 +145,9 @@ In this example, we show how can you plot decision lines of different classifier
 ![DecisionLines.jpg](https://github.com/domingomery/Balu/blob/master/Examples/Figures/DecisionLines.jpg)
 
 
+# 6. Evaluation
+
+## Cross-validation
+With Balu it is very easy to evalute many classifiers on the same data. Take a look of this code to see how to compute 10-fold cross-validation performance of 9 classifiers:
+![ExampleCrossVal.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleCrossVal.png)
  
