@@ -110,7 +110,13 @@ In Balu, there are some definitions:
 * `X` is the training data (one sample per row). It is a matrix of Nxm elements, N samples and each sample has m features.
 * `d` is the ideal classification of `X`. It is a vector of Nx1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
 * `Xt` is the testing data defined as `X`. It is a matrix of Ntxm elements, Nt samples and each sample has m features.
-* `dt` is the ideal classification of `Xt`, it is used to evaluate the classification of `Xt`.
+* `dt` is the ideal classification of `Xt`. It is a vector of Nx1 elements. It is used to evaluate the classification of `Xt`.
+* `op` are the options of the classifier. For example, for KNN with 3 neighbors, we define `op.k=3`.
+
+In Balu, the classifiers are implemented as functions `Bcl_name`, where `name` is the name of the classifier. See the following example that shows `Bcl_lda`. 
+
+
+
 
  
 
