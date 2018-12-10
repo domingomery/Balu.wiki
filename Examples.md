@@ -111,7 +111,7 @@ In Balu, there are some definitions:
 * `d` is the ideal classification of `X`. It is a vector of N x 1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
 * `Xt` is the testing data defined as `X`. It is a matrix of Nt x m elements, Nt samples, and each sample has m features.
 * `dt` is the ideal classification of `Xt`. It is a vector of Nt x 1 elements. `dt` is never used to train a classifier, it is used to evaluate the classification of `Xt`.
-* `ds` is the real classification of `Xt`, i.e., the prediction using the trained classifier. It is a vector of Nt x 1 elements. `ds` has to be compared with `ds` to evaluate the performance of the classification of `Xt`.
+* `ds` is the real classification of `Xt`, i.e., the prediction using the trained classifier. It is a vector of Nt x 1 elements. `ds` has to be compared with `dt` to evaluate the performance of the classification of `Xt`. If the prediction is perfect, `ds(i)` is equal to `dt(i)` for every testing sample `i` = 1, ... Nt. 
 
 * `op` are the options of the classifier. For example, for KNN with 3 neighbors, we define `op.k=3`.
 
