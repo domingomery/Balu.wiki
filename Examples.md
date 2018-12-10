@@ -66,6 +66,7 @@ if you don't want to calibrate the computer vision system you can use the theore
 # 3. Feature Extraction
 
 ## How to separate T & Y
+![Segmentation.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleClassificationTY.png)
 In this example we show how to separate the characters 'T' and 'Y' using the eccentricity of the segmented regions. We use the [train image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to establish the threshold automatically and the [test image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to evaluate it [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_clasiTY.m).  
 
 ## Hu moments
