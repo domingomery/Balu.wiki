@@ -106,9 +106,17 @@ In this example, we preselect 10 features using SFS with Fisher criterium, and a
 In this example, we show how to test several feature selection algorithms and their combinations [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_fscombination.m). 
 
 # 5. Classification
+In Balu, there are some definitions:
+* `X` is the training data (one sample per row). It is a matrix of Nxm elements, N samples and each sample has m features.
+* `d` is the ideal classification of `X`. It is a vector of Nx1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
+* `Xt` is the testing data defined as `X`. It is a matrix of Ntxm elements, Nt samples and each sample has m features.
+* `dt` is the ideal classification of `Xt`, it is used to evaluate the classification of `Xt`.
+
+ 
+
 
 ## Example with LDA
-With simple code lines you are able to train and test a classifier
+With simple code lines you are able to train and test a classifier. 
 ![ExampleLDA.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleLDA.png)
 
 ### Training & Test together
