@@ -11,7 +11,8 @@ See how can be used this 10-line code to design automatically a computer vision 
 In this example, we show how to detect pen tips in pencil cases using a tracking algorithm [see Balu Code](https://github.com/domingomery/Balu/blob/master/Tracking/Btr_demo.m). Details of the method are published in this [paper](http://web.ing.puc.cl/~dmery/Prints/Conferences/International/2011-OTCBVS-MultiXray.pdf) and [video](http://www.youtube.com/watch?v=k1qJldAfiQU). If you want to use the graphic user interface shown in this video, execute the command `Btr_gui` and load the file [pencase.mat](https://github.com/domingomery/Balu/blob/master/ImagesAndData/pencase.mat).
 
 # 2. Image Processing
-## Segmentation of an object in homogeneous background
+## Segmentation of an object in a homogeneous background
+![Segmentation.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/Segmentation.png)
 With only this command `Bio_segshow('testimg1.jpg')` you can obtain this figure. In addition, you can test any segmentation algorithm using simple commands like the followings bellow. Details of the method are published in this paper.
 
 `I = imread('testimg2.jpg');`
