@@ -107,6 +107,29 @@ In this example, we show how to test several feature selection algorithms and th
 
 # 5. Classification
 
+## Example with LDA
+With simple code lines you are able to train and test a classifier
+![ExampleLDA.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleLDA.png)
+
+### Training & Test together
+`load datagauss             % simulated data (2 classes, 2 features)`
+`Bio_plotfeatures(X,d)      % plot feature space`
+`op.p = [0.5 0.5];          % a priori probabilities`
+`ds = Bcl_lda(X,d,Xt,op);   % LDA classifier`
+`p = Bev_performance(ds,dt) % performance on test data`
+
+### Only Training
+`load datagauss             % simulated data (2 classes, 2 features)`
+`Bio_plotfeatures(X,d)      % plot feature space`
+`op.p = [0.5 0.5];          % a priori probabilities`
+`op = Bcl_lda(X,d,op);      % LDA classifier`
+
+### Only Testing (after training)
+`ds = Bcl_lda(Xt,op);       % LDA classifier`
+`p = Bev_performance(ds,dt) % performance on test data`
+
+
+
 ## Decision lines for classifiers of two features
 
 In this example, we show how can you plot decision lines of different classifiers  [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_decisionline.m).
