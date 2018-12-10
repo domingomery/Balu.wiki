@@ -17,7 +17,23 @@ Considerable research efforts in computer vision applied to several areas have b
 
 * It includes a general framework that designs a computer vision system automatically in only 12-line code or using 2 graphic user interfaces (for feature extraction and for feature and classifier selection). It finds (without human interaction) the features and the classifiers for a given visual task avoiding the classical trial and error framework commonly used by human designers.
 
+## Citation
 
+* APA
+
+Mery, D. (2011): BALU: A Matlab toolbox for computer vision, pattern recognition and image processing. 
+http://dmery.ing.puc.cl/index.php/balu
+
+* BibTex:
+
+`@MISC{Mery2011Balu,`
+
+`author = {Domingo Mery},`
+
+`title = {{BALU}: A {Matlab} toolbox for computer vision, pattern recognition and image processing
+(http://dmery.ing.puc.cl/index.php/balu)},`
+
+`year = {2011}}`
 
 ## Table of contents
 
