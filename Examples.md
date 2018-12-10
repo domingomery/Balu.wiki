@@ -66,7 +66,7 @@ if you don't want to calibrate the computer vision system you can use the theore
 # 3. Feature Extraction
 
 ## How to separate T & Y
-![Segmentation.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleClassificationTY.png)
+![ExampleClassificationTY.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleClassificationTY.png)
 In this example we show how to separate the characters 'T' and 'Y' using the eccentricity of the segmented regions. We use the [train image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to establish the threshold automatically and the [test image](https://github.com/domingomery/Balu/blob/master/ImagesAndData/TY_1.jpg) to evaluate it [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_clasiTY.m).  
 
 ## Hu moments
@@ -82,12 +82,14 @@ In this example, we show how to build a function that computes the centroid of a
 In this example, we show how to separate three types of arrows using simple Balu commands. The classification is performed thresholding only one feature. See [Training image](https://github.com/domingomery/Balu/blob/master/Examples/arrows_1.bmp), [Test Image](https://github.com/domingomery/Balu/blob/master/Examples/arrows_2.bmp), and [Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_arrows.m).
 
 ## Ellipses
+![ExampleEllipses.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleEllipses.png)
 
-In this example, we show how to fit a binary region to an ellipse. In example 1, we the best ellipses fitted to binary regions of this [image]((https://github.com/domingomery/Balu/blob/master/Examples/forms.bmp)). In example 2, we detect elliptical objects orientated to a determined angle [see Balu Code]((https://github.com/domingomery/Balu/blob/master/Examples/Bex_ellipses.m)).
+In this example, we show how to fit a binary region to an ellipse. In example 1, we the best ellipses fitted to binary regions of this [image]((https://github.com/domingomery/Balu/blob/master/Examples/forms.bmp)). In example 2, we detect elliptical objects orientated to a determined angle [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_ellipses.m)).
 
 
 # 4. Feature Selection
 ## Feature selection with Balu algorithm
+![ExampleSFS.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleSFS.png)
 
 This example shows how to use Bfs_balu algorithm. This algorithm has three steps: (1) normalizes (using `Bft_norm`), (2) cleans (using `Bfs_clean`), and  (3) selects features (using `Bfs_sfs`). In this example, the objective function that is maximized by SFS algorithm is the performance of SVM-RBF classifier [see Balu Code](https://github.com/domingomery/Balu/blob/master/Examples/Bex_sfssvm.m).
 
