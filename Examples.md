@@ -26,6 +26,8 @@ or
 `imshow(R)`
 
 ## Segmentation using clustering
+![Segmentation.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/KmeansSegmentation.png)
+
 Try this command to segment in this image  the sky, the clouds and the palm:
 
 `I = imread('testimg9.jpg');`
