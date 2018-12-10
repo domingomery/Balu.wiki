@@ -108,9 +108,11 @@ In this example, we show how to test several feature selection algorithms and th
 # 5. Classification
 In Balu, there are some definitions:
 * `X` is the training data (one sample per row). It is a matrix of Nxm elements, N samples, and each sample has m features.
-* `d` is the ideal classification of `X`. It is a vector of Nx1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
-* `Xt` is the testing data defined as `X`. It is a matrix of Ntxm elements, Nt samples, and each sample has m features.
-* `dt` is the ideal classification of `Xt`. It is a vector of Nx1 elements. It is used to evaluate the classification of `Xt`.
+* `d` is the ideal classification of `X`. It is a vector of N x 1 elements. For example, `d(i)` is `1` if sample `i` belongs to class `1`.
+* `Xt` is the testing data defined as `X`. It is a matrix of Nt x m elements, Nt samples, and each sample has m features.
+* `dt` is the ideal classification of `Xt`. It is a vector of Nt x 1 elements. `dt` is never used to train a classifier, it is used to evaluate the classification of `Xt`.
+* `ds` is the real classification of `Xt`, i.e., the prediction using the trained classifier. It is a vector of Nt x 1 elements. `ds` has to be compared with `ds` to evaluate the performance of the classification of `Xt`.
+
 * `op` are the options of the classifier. For example, for KNN with 3 neighbors, we define `op.k=3`.
 
 In Balu, the classifiers are implemented as functions `Bcl_`_name_, where _name_ is the name of the classifier. See the following example that shows Linear Discriminant Analysis using `Bcl_lda`. 
