@@ -148,6 +148,6 @@ In this example, we show how can you plot decision lines of different classifier
 # 6. Evaluation
 
 ## Cross-validation
-With Balu it is very easy to evalute many classifiers on the same data. Take a look of this code to see how to compute 10-fold cross-validation performance of 9 classifiers:
+With Balu it is very easy to evalute many classifiers on the same data. Take a look of this code to see how to compute 10-fold cross-validation performance of 9 classifiers (this example is given by typing `help Bev_crossval`)
 ![ExampleCrossVal.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleCrossVal.png)
  
