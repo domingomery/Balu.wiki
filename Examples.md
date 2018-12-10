@@ -125,7 +125,7 @@ In Balu, the classifiers are implemented as functions `Bcl_`_name_, where _name_
 With simple code lines you are able to train and test a classifier. 
 ![ExampleLDA.png](https://github.com/domingomery/Balu/blob/master/Examples/Figures/ExampleLDA.png)
 
-### Training & Test together
+### LDA: Training & Test together
 `load datagauss             % simulated data (2 classes, 2 features)`
 
 `Bio_plotfeatures(X,d)      % plot feature space`
@@ -136,7 +136,7 @@ With simple code lines you are able to train and test a classifier.
 
 `p = Bev_performance(ds,dt) % performance on test data`
 
-### Only Training
+### LDA: Only Training
 
 `load datagauss             % simulated data (2 classes, 2 features)`
 
@@ -146,10 +146,12 @@ With simple code lines you are able to train and test a classifier.
 
 `op = Bcl_lda(X,d,op);      % LDA classifier`
 
-### Only Testing (after training)
+### LDA: Only Testing (after training)
 `ds = Bcl_lda(Xt,op);       % LDA classifier`
 
 `p = Bev_performance(ds,dt) % performance on test data`
+
+The same code can be used with `Bcl_qda`, `Bcl_knn`, ... you only have to define correctly options variable `op`. Each classifier has an example, e.g., for KNN you only have to type `help Bcl_knn` to see how to see a very simple example that shows you how to define the options.
 
 
 
